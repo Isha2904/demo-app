@@ -1,7 +1,7 @@
-from python:3.9-slim
-Workdir /app
-Copy requirements.text .
-Run pip install -r requirements.txt
-Copy . .
-Expose 8000
+FROM python:3.9-slim
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install -r requirements.txt
+COPY . .
+EXPOSE 8000
 CMD ["python", "app.py"]

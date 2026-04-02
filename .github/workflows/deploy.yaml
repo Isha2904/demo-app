@@ -20,5 +20,3 @@ jobs:
         docker build -t ${{ secrets.DOCKERHUB_USERNAME }}/demo-app-backend:latest ./backend
         docker push ${{ secrets.DOCKERHUB_USERNAME }}/demo-app-backend:latest
       
-    - name: trigger Webhook
-      run: curl -X POST http://122.176.215.69:10010
